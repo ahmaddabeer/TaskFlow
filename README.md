@@ -29,12 +29,6 @@ TaskFlow is a simple and user-friendly Android task management application built
 - MVVM Architecture
 - Kotlin Coroutines & Flow
 
-## Project Status
-
-🚧 **Currently in Development**
-
-Core task management features are being developed. UI improvements and additional feature enhancements are still in progress.
-
 ## Purpose
 
 This project is part of my Android development learning and internship journey, focused on gaining practical experience with modern Android development and building real-world applications.
